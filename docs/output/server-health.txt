@@ -1,0 +1,18 @@
+=================================
+       SERVER HEALTH REPORT
+=================================
+
+Hostname: vedantdevops
+Uptime: up 1 hour, 47 minutes
+
+Disk Usage:
+Root Disk Usage: 71%
+DISK STATUS: HEALTHY
+
+Memory Usage:
+RAM Usage: 46%
+MEMORY STATUS: HEALTHY
+
+=================================
+       HEALTH CHECK COMPLETE
+=================================

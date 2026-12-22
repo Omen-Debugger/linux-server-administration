@@ -1,0 +1,14 @@
+=================================
+       LINUX SYSTEM REPORT
+=================================
+Hostname: vedantdevops
+Username: vedant
+Operating System:
+Ubuntu 26.04.1 LTS
+Kernel Version: 7.0.0-48-generic
+Architecture: aarch64
+CPU Model: -
+CPU Cores: 4
+Current Date: Tue Dec 22 09:29:31 PM UTC 2026
+=================================
+System information collected!

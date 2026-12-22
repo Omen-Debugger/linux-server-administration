@@ -1,0 +1,26 @@
+=================================
+       DISK USAGE REPORT
+=================================
+
+Filesystem Disk Usage:
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              677M  1.2M  676M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   22G   15G  6.0G  71% /
+tmpfs                              1.7G     0  1.7G   0% /dev/shm
+efivarfs                            56K  8.9K   48K  16% /sys/firmware/efi/efivars
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs                              1.7G   36K  1.7G   1% /tmp
+/dev/vda2                          2.0G  229M  1.6G  13% /boot
+/dev/vda1                          1.1G  6.6M  1.1G   1% /boot/efi
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none                               1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs                              339M   52K  339M   1% /run/user/1000
+tmpfs                              339M   48K  339M   1% /run/user/105
+
+Checking Root Filesystem...
+Root Disk Usage: 71%
+STATUS: Disk usage is healthy.
+
+Disk monitoring completed!
+=================================

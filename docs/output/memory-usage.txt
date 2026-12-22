@@ -1,0 +1,18 @@
+=================================
+      MEMORY USAGE REPORT
+=================================
+
+System Memory Information:
+               total        used        free      shared  buff/cache   available
+Mem:           3.3Gi       1.5Gi       104Mi        23Mi       1.8Gi       1.8Gi
+Swap:          3.8Gi          0B       3.8Gi
+
+Checking RAM Usage...
+RAM Usage: 46%
+STATUS: Memory usage is healthy.
+
+Swap Information:
+Swap:          3.8Gi          0B       3.8Gi
+
+Memory monitoring completed!
+=================================
